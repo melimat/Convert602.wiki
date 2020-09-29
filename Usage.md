@@ -28,6 +28,6 @@ After opening up settings, there are these GUI elements:
 - **Maximal number of characters for T602 file** - Sometimes, when the text extracted from input document is so large (especially when converting some above 100 pages long PDF publications), that, T602 as old software won't be able to open the file if all that text was in there. In these situations the text is separated in several smaller T602 files. This number is limit for characters for one file. There is also *Reset to default value* button for this option.
 - **Language** - Drop-down menu specifying language of the app. English and Czech language are supported right now.
 All configuration data are stored in AppData in *.ini* file.
-- **Apply settings** - After pressing the button the settings are updated and the settings window is closed
-- **Storno** - Button that closes the settings window
+- **Apply settings** - After pressing the button the settings are updated and the settings window is closed.
+- **Storno** - Button that closes the settings window.
 
